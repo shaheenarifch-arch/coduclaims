@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#0f766e" />
+<title>AI in Medical Coding: A Human-in-the-Loop Guide</title><meta name="description" content="How to use AI in medical coding safely: where it helps coders, where humans stay in charge, compliance guardrails, a pilot plan and what to measure.">
+<link rel="canonical" href="https://massmedicalcoding.com/blog/ai-in-medical-coding-human-in-the-loop">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Mass Medical Coding"><meta property="og:title" content="AI in Medical Coding: A Human-in-the-Loop Guide for Small Practices">
+<meta property="og:description" content="How to use AI in medical coding safely: where it helps coders, where humans stay in charge, compliance guardrails, a pilot plan and what to measure."><meta property="og:url" content="https://massmedicalcoding.com/blog/ai-in-medical-coding-human-in-the-loop"><meta property="og:image" content="https://images.unsplash.com/photo-1758691461888-b74515208d7a?w=1200&amp;h=630&amp;q=80&amp;auto=format&amp;fit=crop"><meta property="og:image:alt" content="A medical professional working on a computer at a desk in a clinic office">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AI in Medical Coding: A Human-in-the-Loop Guide for Small Practices"><meta name="twitter:description" content="How to use AI in medical coding safely: where it helps coders, where humans stay in charge, compliance guardrails, a pilot plan and what to measure."><meta name="twitter:image" content="https://images.unsplash.com/photo-1758691461888-b74515208d7a?w=1200&amp;h=630&amp;q=80&amp;auto=format&amp;fit=crop">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AI in Medical Coding: A Human-in-the-Loop Guide for Small Practices", "description": "How to use AI in medical coding safely: where it helps coders, where humans stay in charge, compliance guardrails, a pilot plan and what to measure.", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "mainEntityOfPage": "https://massmedicalcoding.com/blog/ai-in-medical-coding-human-in-the-loop", "author": {"@type": "Person", "name": "Shaheen Arif", "url": "https://massmedicalcoding.com/author/shaheen-arif/", "jobTitle": "Founder and Editor", "sameAs": ["https://www.linkedin.com/in/shaheen-arif-338073227/"]}, "publisher": {"@type": "Organization", "name": "Mass Medical Coding", "url": "https://massmedicalcoding.com/"}, "image": ["https://images.unsplash.com/photo-1758691461888-b74515208d7a?w=1200&h=630&q=80&auto=format&fit=crop"], "keywords": "AI in medical coding, computer-assisted coding, human in the loop, AI scribes, coding compliance", "citation": ["https://oig.hhs.gov/compliance/general-compliance-program-guidance/", "https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits", "https://www.cms.gov/medicare/coding-billing/icd-10-codes", "https://www.cdc.gov/nchs/icd/icd-10-cm.htm", "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system", "https://www.ama-assn.org/practice-management/cpt", "https://www.hhs.gov/hipaa/for-professionals/covered-entities/sample-business-associate-agreement-provisions/index.html", "https://www.linkedin.com/pulse/stop-putting-ai-between-me-my-doctor-how-much-artificial-srbsc/"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mass Medical Coding", "item": "https://massmedicalcoding.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://massmedicalcoding.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "AI in Medical Coding: A Human-in-the-Loop Guide for Small Practices", "item": "https://massmedicalcoding.com/blog/ai-in-medical-coding-human-in-the-loop"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Will AI replace medical coders?", "acceptedAnswer": {"@type": "Answer", "text": "Not in a well-run practice. AI can take over repetitive searching and first drafts, but coders are still needed to check suggestions against the record, apply payer rules, query providers and defend claims in audits. The role is shifting toward review and quality."}}, {"@type": "Question", "name": "What is computer-assisted coding?", "acceptedAnswer": {"@type": "Answer", "text": "Computer-assisted coding is software that reads clinical documentation and suggests codes for a coder to review. Newer tools use AI models to make those suggestions, but the coder still confirms the final codes."}}, {"@type": "Question", "name": "Can AI choose E/M levels?", "acceptedAnswer": {"@type": "Answer", "text": "A tool can suggest a level, but a person should decide. E/M levels depend on the documented medical decision making or time, and errors in E/M coding are a common audit focus."}}, {"@type": "Question", "name": "Is it safe to use ChatGPT or other public chatbots for coding?", "acceptedAnswer": {"@type": "Answer", "text": "Do not put patient information into a public chatbot that is not covered by a HIPAA business associate agreement and approved by your practice. Public chatbots can also suggest codes that are outdated or do not exist, so never use their answers without checking the official code sets."}}, {"@type": "Question", "name": "Who is responsible if an AI tool picks the wrong code?", "acceptedAnswer": {"@type": "Answer", "text": "The practice that submits the claim. That is why a coder should confirm every code and why an audit trail of suggestions and changes matters."}}, {"@type": "Question", "name": "How should we start with AI in medical coding?", "acceptedAnswer": {"@type": "Answer", "text": "Run a small pilot on one provider or service line, starting in shadow mode where the tool suggests codes but coders code as usual. Compare results, then move to assisted mode with full review, and measure clean claims, denials and audit accuracy."}}]}</script>
+<style id="fs-footer-css">
+.fs-footer{margin-top:40px;padding:26px 16px 22px;border-top:1px solid rgba(128,128,128,.28);font-size:14px;line-height:1.5}
+.fs-strip{max-width:1100px;margin:0 auto}
+.fs-row{display:flex;flex-wrap:wrap;gap:18px 36px;align-items:center;justify-content:space-between}
+.fs-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.fs-nl{display:flex;flex-wrap:wrap;gap:8px;max-width:470px;margin:0}
+.fs-nl input[type=email]{flex:1 1 210px;min-width:0;min-height:42px;box-sizing:border-box;padding:8px 12px;border:1px solid rgba(128,128,128,.5);border-radius:10px;background:#fff;color:#111;font:inherit;font-size:15px}
+.fs-nl button{min-height:42px;padding:8px 18px;border:0;border-radius:10px;background:var(--fs-accent,#1f2937);color:var(--fs-accent-fg,#fff);font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.fs-consent{flex-basis:100%;display:flex;gap:8px;align-items:flex-start;font-size:12px;line-height:1.4;opacity:.85}
+.fs-consent input{margin:2px 0 0}
+.fs-side{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.fs-soc{display:flex;flex-wrap:wrap;gap:10px}
+.fs-soc a,.fs-soc span{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid rgba(128,128,128,.5);color:inherit;text-decoration:none}
+.fs-contact{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0}
+.fs-contact a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.fs-disclosure{max-width:1100px;margin:14px auto 0;font-size:12px;line-height:1.5;opacity:.8}
+.fs-back-row{margin:0 0 10px;font-size:14px}
+.fs-back{display:inline-flex;align-items:center;gap:6px;color:inherit;text-decoration:none;font-weight:600;opacity:.85}
+.fs-back:hover{opacity:1;text-decoration:underline}
+.fs-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style><style>
+:root{--text:#17211d;--muted:#64706b;--bg:#f7f9f7;--card:#fff;--accent:#176a4b;--accent2:#cf5a1f;--line:#dde5df;--soft:#edf6f0;--shadow:0 14px 38px rgba(23,55,44,.08)}
+@media(prefers-color-scheme:dark){:root{--text:#f0f5f2;--muted:#a8b5ae;--bg:#101713;--card:#17211d;--accent:#67d5a5;--accent2:#ff9a67;--line:#304039;--soft:#1b2c24;--shadow:none}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.72 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--accent);text-underline-offset:3px}.site-shell{max-width:1120px;margin:0 auto;padding:24px 18px 72px}.article-card{max-width:900px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,5vw,54px);box-shadow:var(--shadow)}
+.breadcrumb a,.meta{color:var(--muted);font-size:14px}.meta{margin:9px 0 12px}.byline{color:var(--muted);font-size:14px;margin:-4px 0 18px}h1{line-height:1.08;font-size:clamp(32px,5vw,52px);letter-spacing:-.035em;margin:.3em 0 .45em}h2{font-size:clamp(23px,3vw,30px);line-height:1.2;margin:2.15em 0 .65em;letter-spacing:-.02em}h3{font-size:19px;line-height:1.35;margin:1.5em 0 .45em}p{margin:.7em 0}ul,ol{padding-left:1.3em}li{margin:.35em 0}section{margin:0;padding:0}aside{margin:22px 0;padding:16px 18px;border-left:4px solid var(--accent2);background:var(--soft);border-radius:10px}
+.disclosure,.health-note{font-size:13px;color:var(--muted);border-left:3px solid var(--line);padding:8px 0 8px 12px;margin:12px 0 20px}.toc{margin:22px 0 30px;padding:18px 20px;background:var(--soft);border:1px solid var(--line);border-radius:16px}.toc strong{display:block;margin-bottom:8px;color:var(--accent)}.toc ol{columns:2;column-gap:36px;margin:0;padding-left:20px}.toc li{break-inside:avoid;font-size:15px}
+#quick-answer{color:var(--accent)}#at-a-glance{color:var(--accent)}#how-to-choose{color:var(--accent)}#limitations-and-checks{color:var(--accent2)}#bottom-line{color:var(--accent)}table{width:100%;border-collapse:separate;border-spacing:0;font-size:15px;overflow:hidden;border:1px solid var(--line);border-radius:14px;margin:16px 0 24px}caption{caption-side:top;text-align:left;font-weight:700;padding:0 0 8px;color:var(--muted);font-size:14px}th,td{border-bottom:1px solid var(--line);padding:11px 12px;text-align:left;vertical-align:top}th{background:var(--soft);font-weight:800}tr:last-child td{border-bottom:0}blockquote{border-left:4px solid var(--accent);margin:1.3em 0;padding:4px 0 4px 18px;color:var(--muted)}
+.picks{list-style:none;padding:0;margin:14px 0 8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}.pick{margin:0}.pick a{display:flex;flex-direction:column;height:100%;text-decoration:none;color:var(--text);border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}.pick img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#fff}.pick-name{padding:10px 12px 4px;font-size:14px;line-height:1.35;font-weight:600}.pick-price{padding:0 12px;font-weight:800}.pick-cta{margin-top:auto;padding:10px 12px 12px;color:var(--accent);font-size:14px;font-weight:700}.pick-note{font-size:13px;color:var(--muted)}
+.back{margin-top:42px;padding-top:22px;border-top:1px solid var(--line)}@media(max-width:700px){.site-shell{padding:10px 10px 44px}.article-card{border-radius:16px;padding:20px 16px;box-shadow:none}.toc ol{columns:1}table{display:block;overflow-x:auto}h1{font-size:34px}body{font-size:16px}.picks{grid-template-columns:repeat(2,1fr);gap:10px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.site-shell{display:grid;grid-template-columns:minmax(0,900px) 230px;gap:24px;justify-content:center;align-items:start}.site-shell>.article-card{margin:0;width:100%}.side-rail{position:sticky;top:18px;margin:0;padding:14px;border:1px solid var(--line);border-left:1px solid var(--line);border-radius:18px;background:var(--card)}.rail-title{margin:0 0 8px;font-weight:800;font-size:15px}.picks.rail{grid-template-columns:1fr;gap:10px;margin:0}.rail .pick-name{font-size:13px}
+@media(max-width:1100px){.site-shell{grid-template-columns:minmax(0,900px)}.side-rail{position:static}.picks.rail{grid-template-columns:repeat(3,1fr)}}@media(max-width:700px){.picks.rail{grid-template-columns:repeat(2,1fr)}}
+</style>
+<style id="hero-image-style">
+.hero-image {
+    width: 100%;
+    margin: 24px 0 32px;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #f0fdfa;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1200 / 630;
+    object-fit: cover;
+}
+.hero-image figcaption{padding:8px 14px;font-size:13px;line-height:1.4;color:#3d4a45}
+.hero-image figcaption a{color:inherit}
+</style>
+<style id="gsx-visuals-style">.gv-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0 18px;font-size:14px;opacity:.85}.gv-tag{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.02em;background:color-mix(in srgb,#176a4b 14%,transparent);color:#176a4b}.gv-hero{background:none;margin:18px 0 22px}.gv-hero::before,.gv-hero::after{content:none}.gv-hero svg,.gv-figure svg{display:block;width:100%;height:auto;border-radius:16px}.gv-figure{margin:18px 0 22px}.gv-figure figcaption{font-size:13px;opacity:.7;margin-top:6px}section:has(> h2[id^="quick-answer"]){border:1px solid color-mix(in srgb,#176a4b 35%,transparent);border-left:5px solid #176a4b;border-radius:14px;padding:6px 20px 10px;background:color-mix(in srgb,#176a4b 7%,transparent)}</style><style id="post-extra">
+.post-photo{margin:28px 0}.post-photo img{display:block;width:100%;height:auto;border-radius:12px}
+.post-photo figcaption{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.45}
+.book-picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:16px 0}
+.book-pick{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--soft)}
+.book-pick p{margin:6px 0}.book-name{font-weight:800}
+.book-cta{display:inline-block;padding:8px 14px;border-radius:999px;background:#0f766e;color:#fff!important;text-decoration:none;font-weight:700}
+</style>
+</head>
+<body><main class="site-shell"><article class="article-card">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Mass Medical Coding</a> › <a href="/blog/">Blog</a></nav><p class="health-note">This content is for general informational purposes and is not a substitute for professional medical advice, diagnosis, or treatment.</p><p class="fs-back-row"><a class="fs-back" href="/blog/" onclick="if(document.referrer&&document.referrer.indexOf(location.host)>-1&&history.length>1){history.back();return false}"><span aria-hidden="true">&larr;</span> Back</a></p>
+<h1>AI in Medical Coding: A Human-in-the-Loop Guide for Small Practices</h1>
+<p class="gv-meta"><span class="gv-tag">Guide</span><span>13 min read</span></p>
+<p class="byline">By <a href="/author/shaheen-arif/" rel="author">Shaheen Arif</a>, Founder and Editor · Editorially reviewed by <a href="https://www.linkedin.com/in/talha-naeem-choudary-2a4792376/" rel="noopener" target="_blank">Talha N. Ch</a> for clarity, sourcing and accuracy · Updated <time datetime="2026-12-07">December 7, 2026</time></p>
+<figure class="hero-image">
+    <img src="https://images.unsplash.com/photo-1758691461888-b74515208d7a?w=1600&amp;q=80&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1758691461888-b74515208d7a?w=800&amp;q=80&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1758691461888-b74515208d7a?w=1600&amp;q=80&amp;auto=format&amp;fit=crop 1600w, https://images.unsplash.com/photo-1758691461888-b74515208d7a?w=2400&amp;q=80&amp;auto=format&amp;fit=crop 2400w, https://images.unsplash.com/photo-1758691461888-b74515208d7a?w=3840&amp;q=80&amp;auto=format&amp;fit=crop 3840w" sizes="(max-width: 900px) 100vw, 900px" alt="A medical professional working on a computer at a desk in a clinic office" width="1600" height="900" loading="eager" fetchpriority="high" decoding="async">
+    <figcaption>Photo: <a href="https://unsplash.com/photos/doctor-typing-on-computer-in-office-vHm47nsCBkM" rel="noopener" target="_blank">Vitaly Gariev</a> on <a href="https://unsplash.com" rel="noopener" target="_blank">Unsplash</a></figcaption>
+</figure>
+<p>Artificial intelligence is arriving in medical coding fast. Encoders suggest codes, documentation tools draft notes, and billing software promises to predict denials before a claim goes out. Used well, AI can take repetitive work off coders and billers and help a small practice get paid accurately. Used carelessly, it can turn small documentation gaps into a pattern of wrong claims. This guide explains how to use AI in medical coding with a trained human in charge of every code that leaves your office. It is written for independent and small group practices in the US, and for the coders, billers and practice managers who keep them running.</p>
+
+<nav class="toc" aria-label="On this page"><strong>On this page</strong><ol><li><a href="#quick-answer">Quick answer</a></li><li><a href="#key-takeaways">Key takeaways</a></li><li><a href="#what-ai-can-and-cannot-do">What AI can and cannot do in medical coding</a></li><li><a href="#where-ai-helps-coders">Where AI helps coders today</a></li><li><a href="#where-humans-stay-in-charge">Where humans must stay in charge</a></li><li><a href="#human-in-the-loop-workflow">A human-in-the-loop coding workflow</a></li><li><a href="#ai-scribes-and-documentation">AI scribes and documentation: the new coding risk</a></li><li><a href="#compliance-guardrails">Compliance guardrails for AI in coding</a></li><li><a href="#patient-billing-questions">Patient billing questions: keep a human path</a></li><li><a href="#how-to-evaluate-a-tool">How to evaluate an AI coding tool</a></li><li><a href="#measure-what-matters">Measure what matters</a></li><li><a href="#common-mistakes">Common mistakes to avoid</a></li><li><a href="#thirty-day-pilot">A 30-day pilot plan</a></li><li><a href="#books-for-coders">Books for coders who want to stay ahead</a></li><li><a href="#how-mass-medical-coding-helps">How Mass Medical Coding helps</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li><li><a href="#related-guides">Related guides</a></li><li><a href="#sources-and-further-reading">Sources and further reading</a></li></ol></nav>
+
+
+<section>
+<h2 id="quick-answer">Quick answer</h2>
+<p>Use AI in medical coding to suggest, sort and draft, and keep a certified coder or the provider responsible for every final code. Good first uses are code suggestions that a coder confirms, flags for missing documentation, edit checks before submission, denial pattern reports and first drafts of appeal letters. Do not let any tool choose E/M levels, modifiers or diagnosis codes on its own, and never code from what the AI thinks happened rather than what the provider documented. Make sure any vendor that touches patient information signs a HIPAA business associate agreement, and measure the tool by accuracy and clean claims, not speed alone.</p>
+</section>
+
+<section>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>AI predicts likely codes; it does not know what happened in the exam room. The record does.</li>
+<li>Code only what the provider documented. AI-drafted notes must be reviewed and signed by the provider before coding.</li>
+<li>A coder confirms or changes every AI suggestion, and those changes are valuable feedback.</li>
+<li>Accuracy beats speed. Faster wrong claims create denials, refunds and audit risk.</li>
+<li>Check HIPAA agreements, CPT licensing and annual code set updates before you buy any tool.</li>
+<li>Patients with billing questions should always be able to reach a person.</li>
+</ul>
+</section>
+
+<section>
+<h2 id="what-ai-can-and-cannot-do">What AI can and cannot do in medical coding</h2>
+<p>Most AI coding tools work by prediction. They read the words in a note and estimate which codes usually go with words like those. That is useful, because a large share of coding is pattern recognition. But prediction is not knowledge. The tool does not know whether the provider actually performed a service, what the patient's history really is, or whether a payer has a special rule for that code this year.</p>
+<p>Generative AI adds a second risk: it can produce confident text that is simply wrong. A model asked for a code may offer one that looks right but does not exist, does not match the documentation, or belongs to an older code set. In coding, a plausible error is still an error, and it goes out under your practice's name.</p>
+<p>That is why the right model for coding is human in the loop. The AI does the first pass. A trained coder checks it against the record, the official code sets and the payer's rules, and then decides. The provider remains responsible for the documentation itself.</p>
+<figure class="post-photo"><img src="https://images.unsplash.com/photo-1613733539639-b7b0f93b96ea?w=1600&amp;q=80&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1613733539639-b7b0f93b96ea?w=800&amp;q=80&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1613733539639-b7b0f93b96ea?w=1600&amp;q=80&amp;auto=format&amp;fit=crop 1600w, https://images.unsplash.com/photo-1613733539639-b7b0f93b96ea?w=2400&amp;q=80&amp;auto=format&amp;fit=crop 2400w, https://images.unsplash.com/photo-1613733539639-b7b0f93b96ea?w=3840&amp;q=80&amp;auto=format&amp;fit=crop 3840w" sizes="(max-width: 900px) 100vw, 900px" width="1600" height="1067" alt="A person typing at a desk computer in an office" loading="lazy" decoding="async"><figcaption>The coder's review is the step that turns a prediction into a defensible claim. Photo: <a href="https://unsplash.com/photos/person-wearing-silver-ring-using-black-computer-keyboard-9OnppW9mlCY" rel="noopener" target="_blank">MedicAlert UK</a> on <a href="https://unsplash.com" rel="noopener" target="_blank">Unsplash</a></figcaption></figure>
+</section>
+
+<section>
+<h2 id="where-ai-helps-coders">Where AI helps coders today</h2>
+<p>The best uses of AI in a coding workflow remove repetitive searching and typing, so coders can spend their time on judgment. Strong candidates include:</p>
+<ul>
+<li><strong>Code suggestions for review:</strong> computer-assisted coding that proposes ICD-10-CM, CPT and HCPCS codes from the note, with the supporting text highlighted so the coder can check it quickly.</li>
+<li><strong>Documentation gap flags:</strong> alerts when a note is missing details a code needs, such as laterality, acuity or the link between a condition and its cause, so the coder can send a query.</li>
+<li><strong>Draft provider queries:</strong> a first draft of a clear, non-leading query that the coder edits before it goes to the provider.</li>
+<li><strong>Edit checks before submission:</strong> catching code pairs that conflict with <a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" rel="noopener" target="_blank">CMS National Correct Coding Initiative (NCCI) edits</a>, missing modifiers or mismatched dates before the payer sees them.</li>
+<li><strong>Denial pattern analysis:</strong> grouping denials by reason, payer and provider so you can fix root causes, not just individual claims.</li>
+<li><strong>Appeal and correspondence drafts:</strong> first drafts of appeal letters and payer replies that a biller completes with the actual facts and records.</li>
+<li><strong>Plain-language patient explanations:</strong> drafts that explain a statement in simple words, reviewed by staff before they are sent.</li>
+</ul>
+<p>Each of these leaves the decision with a person. The tool saves time on the first draft; the coder or biller owns the result.</p>
+</section>
+
+<section>
+<h2 id="where-humans-stay-in-charge">Where humans must stay in charge</h2>
+<p>Some decisions should never be automated, even when a tool is accurate most of the time:</p>
+<ul>
+<li><strong>Final code selection:</strong> a coder or provider confirms every code on the claim.</li>
+<li><strong>E/M levels:</strong> the level must be supported by the documented medical decision making or time, judged by a person who knows the rules.</li>
+<li><strong>Modifiers:</strong> modifiers change payment and can trigger audits, so they need human review.</li>
+<li><strong>Provider queries:</strong> the final wording must be neutral and must not lead the provider toward a higher-paying answer.</li>
+<li><strong>Corrections to documentation:</strong> only the provider can add to or amend their note, following your policy for late entries.</li>
+<li><strong>Audit and payer responses:</strong> anything you tell an auditor or payer must be checked against the record by a responsible person.</li>
+</ul>
+<p>If a vendor describes its product as "autonomous coding," ask exactly which claims it sends without human review, how it decides, and who is accountable when it is wrong. For most small practices, a tool that sends claims without any review is a risk they do not need to take.</p>
+</section>
+
+<section>
+<h2 id="human-in-the-loop-workflow">A human-in-the-loop coding workflow</h2>
+<p>Here is a simple workflow that keeps people in charge while letting AI do the heavy lifting. It fits most small practices, whether coding is done in house or by an outside service.</p>
+<table>
+<thead><tr><th>Step</th><th>Who</th><th>What happens</th></tr></thead>
+<tbody>
+<tr><td>1. Document</td><td>Provider</td><td>Completes and signs the note, reviewing any AI-drafted text line by line.</td></tr>
+<tr><td>2. Suggest</td><td>AI tool</td><td>Proposes codes and highlights the supporting text; flags gaps.</td></tr>
+<tr><td>3. Review</td><td>Coder</td><td>Confirms, changes or removes each code against the record and code sets.</td></tr>
+<tr><td>4. Query</td><td>Coder and provider</td><td>Coder sends a neutral query for any gap; provider answers and amends if needed.</td></tr>
+<tr><td>5. Scrub</td><td>Billing software and biller</td><td>Runs edit checks and payer rules; biller fixes issues before submission.</td></tr>
+<tr><td>6. Learn</td><td>Coding lead</td><td>Reviews overrides, denials and audit findings monthly; tunes the tool and training.</td></tr>
+</tbody>
+</table>
+<p>The most important step is the sixth. Every time a coder changes an AI suggestion, the practice learns something about the tool, the documentation or both. Track those changes. A rising override rate is an early warning; a falling one should be confirmed with audits, not assumed.</p>
+</section>
+
+<section>
+<h2 id="ai-scribes-and-documentation">AI scribes and documentation: the new coding risk</h2>
+<p>Ambient AI scribes, which listen to a visit with the patient's consent and draft the note, can save providers a great deal of time. They also change the coding picture. If the note is drafted by a machine, coders need to be sure it reflects what actually happened and that the provider has reviewed it.</p>
+<p>Watch for three problems. First, notes that include findings or counseling the provider did not perform, because the model filled in typical text. Second, notes that look the same from visit to visit, which auditors may view as cloned documentation. Third, missing details that matter for coding, such as the reason a test was ordered. The rule that has always guided coders still applies: code from the signed documentation, and if it is not documented, it was not done.</p>
+<p>Agree on a simple policy with your providers: AI-drafted notes are reviewed and signed before coding, and coders can send them back with a query when something does not add up.</p>
+<figure class="post-photo"><img src="https://images.unsplash.com/photo-1758691462863-9e1b8a863140?w=1600&amp;q=80&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1758691462863-9e1b8a863140?w=800&amp;q=80&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1758691462863-9e1b8a863140?w=1600&amp;q=80&amp;auto=format&amp;fit=crop 1600w, https://images.unsplash.com/photo-1758691462863-9e1b8a863140?w=2400&amp;q=80&amp;auto=format&amp;fit=crop 2400w, https://images.unsplash.com/photo-1758691462863-9e1b8a863140?w=3840&amp;q=80&amp;auto=format&amp;fit=crop 3840w" sizes="(max-width: 900px) 100vw, 900px" width="1600" height="900" alt="A doctor writing in medical records while talking with a patient at a desk" loading="lazy" decoding="async"><figcaption>Coding starts with the provider's documentation, whoever drafted the first version. Photo: <a href="https://unsplash.com/photos/doctor-consulting-with-a-patient-in-an-office-MJmsLpeHPfg" rel="noopener" target="_blank">Vitaly Gariev</a> on <a href="https://unsplash.com" rel="noopener" target="_blank">Unsplash</a></figcaption></figure>
+</section>
+
+<section>
+<h2 id="compliance-guardrails">Compliance guardrails for AI in coding</h2>
+<p>AI does not change the rules a practice must follow. It changes how quickly a mistake can repeat. Build these guardrails in from the start:</p>
+<ol>
+<li><strong>Accuracy over speed:</strong> set the tool to support correct coding, not to maximize revenue. Billing at a higher level than the documentation supports can lead to overpayment demands and, in serious cases, False Claims Act liability, whether a person or a program picked the code.</li>
+<li><strong>A compliance program that covers AI:</strong> the HHS Office of Inspector General's <a href="https://oig.hhs.gov/compliance/general-compliance-program-guidance/" rel="noopener" target="_blank">General Compliance Program Guidance</a> describes the basics of an effective program, including auditing, monitoring and responding to problems. Add your AI tools to that program.</li>
+<li><strong>Audit trails:</strong> keep a record of what the tool suggested, what the coder changed and why. It protects the practice in an audit and shows the tool is being supervised.</li>
+<li><strong>HIPAA agreements:</strong> any vendor that creates, receives or maintains protected health information for you generally needs a business associate agreement. HHS publishes <a href="https://www.hhs.gov/hipaa/for-professionals/covered-entities/sample-business-associate-agreement-provisions/index.html" rel="noopener" target="_blank">sample business associate agreement provisions</a>. Never paste patient notes into a public chatbot.</li>
+<li><strong>CPT licensing:</strong> CPT codes and descriptors are owned by the <a href="https://www.ama-assn.org/practice-management/cpt" rel="noopener" target="_blank">American Medical Association</a>. Ask vendors how their product licenses CPT content.</li>
+<li><strong>Code set updates:</strong> ICD-10-CM changes every year, with the new codes taking effect on October 1, and CPT updates take effect on January 1. Confirm the tool updates on time and that it uses the right code set for the date of service. The <a href="https://www.cdc.gov/nchs/icd/icd-10-cm.htm" rel="noopener" target="_blank">CDC's ICD-10-CM page</a> and <a href="https://www.cms.gov/medicare/coding-billing/icd-10-codes" rel="noopener" target="_blank">CMS's ICD-10 page</a> publish the official files, and CMS maintains the <a href="https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system" rel="noopener" target="_blank">HCPCS code set</a>.</li>
+</ol>
+</section>
+
+<section>
+<h2 id="patient-billing-questions">Patient billing questions: keep a human path</h2>
+<p>Billing is where many patients feel the most confused and stressed. AI can help staff answer faster, for example by drafting a plain-language explanation of a statement or pulling up the right claim history. But a patient who is worried about a bill should never be stuck in a chatbot loop.</p>
+<p>Give every patient-facing tool a clear way to reach a person, keep the wait short, and route disputes, financial hardship requests and anything involving a complaint straight to staff. Review AI-drafted messages before they are sent. A kind, accurate answer from a person often prevents a complaint, a bad review or an unpaid balance.</p>
+<figure class="post-photo"><img src="https://images.unsplash.com/photo-1758691462858-f1286e5daf40?w=1600&amp;q=80&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1758691462858-f1286e5daf40?w=800&amp;q=80&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1758691462858-f1286e5daf40?w=1600&amp;q=80&amp;auto=format&amp;fit=crop 1600w, https://images.unsplash.com/photo-1758691462858-f1286e5daf40?w=2400&amp;q=80&amp;auto=format&amp;fit=crop 2400w, https://images.unsplash.com/photo-1758691462858-f1286e5daf40?w=3840&amp;q=80&amp;auto=format&amp;fit=crop 3840w" sizes="(max-width: 900px) 100vw, 900px" width="1600" height="900" alt="A doctor holding an older patient's hand while they talk in a clinic" loading="lazy" decoding="async"><figcaption>When a patient is worried, a person should answer. Photo: <a href="https://unsplash.com/photos/doctor-consulting-with-an-elderly-patient-in-an-office-Ey-IxmbZ5TQ" rel="noopener" target="_blank">Vitaly Gariev</a> on <a href="https://unsplash.com" rel="noopener" target="_blank">Unsplash</a></figcaption></figure>
+</section>
+
+<section>
+<h2 id="how-to-evaluate-a-tool">How to evaluate an AI coding tool</h2>
+<p>Before you sign a contract, ask these questions and get the answers in writing:</p>
+<table>
+<thead><tr><th>Question</th><th>What a good answer looks like</th></tr></thead>
+<tbody>
+<tr><td>Does a person review every claim?</td><td>Yes, or the vendor clearly explains which claims are automated and how they are audited.</td></tr>
+<tr><td>Does it show why it chose a code?</td><td>It highlights the supporting text in the note.</td></tr>
+<tr><td>How accurate is it for our specialty?</td><td>The vendor shares results for practices like yours and agrees to a pilot on your own charts.</td></tr>
+<tr><td>Will you sign a business associate agreement?</td><td>Yes, before any patient information is shared.</td></tr>
+<tr><td>How do you license CPT?</td><td>A clear answer that the product is licensed for CPT content.</td></tr>
+<tr><td>How fast do you load code set updates?</td><td>Before the effective date, with a way to code by date of service.</td></tr>
+<tr><td>What audit trail do we get?</td><td>Suggestions, coder changes, user and time, exportable for audits.</td></tr>
+<tr><td>Who owns our data and can we leave?</td><td>You do, with a clear export and deletion process.</td></tr>
+</tbody>
+</table>
+</section>
+
+<section>
+<h2 id="measure-what-matters">Measure what matters</h2>
+<p>Speed is easy to measure and easy to overvalue. Track a balanced set of measures before and after you introduce a tool:</p>
+<ul>
+<li><strong>Clean claim rate:</strong> the share of claims accepted on first submission.</li>
+<li><strong>Denials by reason:</strong> especially coding, medical necessity and documentation denials.</li>
+<li><strong>Coder override rate:</strong> how often coders change AI suggestions, and in which direction.</li>
+<li><strong>Audit accuracy:</strong> results from a regular sample of charts reviewed by a coder who did not code them.</li>
+<li><strong>Time per chart:</strong> useful, but only alongside the accuracy measures above.</li>
+<li><strong>Query turnaround:</strong> how quickly providers answer documentation queries.</li>
+</ul>
+<p>If time per chart drops but denials or audit errors rise, the tool is costing you money, not saving it. Our guide on <a href="/blog/how-to-reduce-claim-denials-small-practices">how to reduce claim denials</a> explains how to track denial reasons and fix root causes.</p>
+</section>
+
+<section>
+<h2 id="common-mistakes">Common mistakes to avoid</h2>
+<ul>
+<li><strong>Trusting the demo:</strong> a tool that looks accurate on the vendor's sample charts may struggle with your specialty, your providers' writing style or your payer mix. Always pilot on your own charts.</li>
+<li><strong>Skipping provider review of AI notes:</strong> coding from an unsigned or unreviewed AI draft invites errors and audit findings.</li>
+<li><strong>Measuring only speed:</strong> faster coding that raises denials or audit errors is a loss, not a gain.</li>
+<li><strong>Letting overrides go unread:</strong> coder changes are the best feedback you have about the tool and your documentation.</li>
+<li><strong>Forgetting the annual updates:</strong> a tool still using last year's code set will produce rejected claims after October 1 or January 1.</li>
+<li><strong>Leaving staff out:</strong> coders and billers who help choose and test the tool are far more likely to use it well and to spot problems early.</li>
+</ul>
+</section>
+
+<section>
+<h2 id="thirty-day-pilot">A 30-day pilot plan</h2>
+<ol>
+<li><strong>Week 1, baseline:</strong> record your current clean claim rate, top denial reasons and average time per chart for one provider or service line.</li>
+<li><strong>Week 1, paperwork:</strong> sign a business associate agreement with the vendor and confirm CPT licensing and code set dates.</li>
+<li><strong>Week 2, shadow mode:</strong> let the tool suggest codes while coders code as usual. Compare the two and note every difference.</li>
+<li><strong>Week 3, assisted mode:</strong> coders start from the AI suggestions but confirm every code. Track overrides and time.</li>
+<li><strong>Week 4, review:</strong> audit a sample of charts, compare the measures with your baseline and decide whether to expand, adjust or stop.</li>
+</ol>
+<p>Keep the pilot small and the review honest. A tool that earns trust on one service line can be extended; a tool that fails quietly can do damage across a whole practice.</p>
+</section>
+
+<section>
+<h2 id="books-for-coders">Books for coders who want to stay ahead</h2>
+<p>AI tools work best in the hands of coders who know the code sets well. These references and workbooks support that. Check the edition year and format on the listing before you buy, since code sets change every year.</p>
+<div class="book-picks">
+<div class="book-pick"><p class="book-name"><a href="https://www.amazon.com/dp/1640163425?tag=get786-20" rel="sponsored nofollow noopener" target="_blank">CPT Professional 2027 (AMA)</a></p><p>The AMA's CPT code book for 2027 professional coding, the reference to check AI suggestions against.</p><p><a class="book-cta" href="https://www.amazon.com/dp/1640163425?tag=get786-20" rel="sponsored nofollow noopener" target="_blank">See it on Amazon</a></p></div>
+<div class="book-pick"><p class="book-name"><a href="https://www.amazon.com/dp/1640163468?tag=get786-20" rel="sponsored nofollow noopener" target="_blank">ICD-10-CM 2027: The Complete Official Codebook</a></p><p>The 2027 diagnosis codebook, for codes that take effect on October 1.</p><p><a class="book-cta" href="https://www.amazon.com/dp/1640163468?tag=get786-20" rel="sponsored nofollow noopener" target="_blank">See it on Amazon</a></p></div>
+<div class="book-pick"><p class="book-name"><a href="https://www.amazon.com/dp/0443350639?tag=get786-20" rel="sponsored nofollow noopener" target="_blank">Buck's Workbook for Step-by-Step Medical Coding, 2026 Edition</a></p><p>Practice exercises that build the judgment AI cannot replace.</p><p><a class="book-cta" href="https://www.amazon.com/dp/0443350639?tag=get786-20" rel="sponsored nofollow noopener" target="_blank">See it on Amazon</a></p></div>
+<div class="book-pick"><p class="book-name"><a href="https://www.amazon.com/dp/1423234707?tag=get786-20" rel="sponsored nofollow noopener" target="_blank">E/M Coding Calculator, QuickStudy Laminated Guide</a></p><p>A quick desk reference for checking E/M levels, one of the areas where human review matters most.</p><p><a class="book-cta" href="https://www.amazon.com/dp/1423234707?tag=get786-20" rel="sponsored nofollow noopener" target="_blank">See it on Amazon</a></p></div>
+</div>
+<p class="disclosure">As an Amazon Associate, Mass Medical Coding earns from qualifying purchases, at no extra cost to you. That never decides which titles we recommend. See our full list of <a href="/blog/best-medical-coding-books-for-2027-cyber-monday">medical coding books for 2027</a>.</p>
+</section>
+
+<section>
+<h2 id="how-mass-medical-coding-helps">How Mass Medical Coding helps</h2>
+<p>Mass Medical Coding works with independent and small group practices across the US on <a href="/medical-coding">medical coding</a>, <a href="/documentation-audits">documentation audits</a> and <a href="/denial-prevention">denial prevention</a>. If you are considering an AI coding tool, we can review a sample of charts, set up a human-in-the-loop workflow and audit the results so you know whether the tool is helping. Our short film <a href="https://www.youtube.com/watch?v=0MfFIo6yUC0" rel="noopener" target="_blank">Careful Hands: Using Generative AI Safely in Health Care</a> covers the same principles for the whole care team. For the bigger picture beyond coding, read <a href="https://blog.getservices.ai/blog/human-centered-ai-in-healthcare.html">Human-Centered AI in Healthcare: Put AI Behind the Scenes</a> on the GetServices.ai blog. To talk about your practice, <a href="/contact">contact us</a> or email <a href="mailto:agents@getservices.ai">agents@getservices.ai</a>.</p>
+</section>
+
+<section>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3>Will AI replace medical coders?</h3>
+<p>Not in a well-run practice. AI can take over repetitive searching and first drafts, but coders are still needed to check suggestions against the record, apply payer rules, query providers and defend claims in audits. The role is shifting toward review and quality.</p>
+<h3>What is computer-assisted coding?</h3>
+<p>Computer-assisted coding is software that reads clinical documentation and suggests codes for a coder to review. Newer tools use AI models to make those suggestions, but the coder still confirms the final codes.</p>
+<h3>Can AI choose E/M levels?</h3>
+<p>A tool can suggest a level, but a person should decide. E/M levels depend on the documented medical decision making or time, and errors in E/M coding are a common audit focus.</p>
+<h3>Is it safe to use ChatGPT or other public chatbots for coding?</h3>
+<p>Do not put patient information into a public chatbot that is not covered by a HIPAA business associate agreement and approved by your practice. Public chatbots can also suggest codes that are outdated or do not exist, so never use their answers without checking the official code sets.</p>
+<h3>Who is responsible if an AI tool picks the wrong code?</h3>
+<p>The practice that submits the claim. That is why a coder should confirm every code and why an audit trail of suggestions and changes matters.</p>
+<h3>How should we start with AI in medical coding?</h3>
+<p>Run a small pilot on one provider or service line, starting in shadow mode where the tool suggests codes but coders code as usual. Compare results, then move to assisted mode with full review, and measure clean claims, denials and audit accuracy.</p>
+</section>
+
+<section>
+<h2 id="related-guides">Related guides</h2>
+<ul><li><a href="/blog/how-to-reduce-claim-denials-small-practices">How to reduce claim denials: a front-end checklist for small practices</a></li><li><a href="/blog/how-to-appeal-denied-insurance-claims-for-medical-practices">How to appeal denied insurance claims for medical practices</a></li><li><a href="/blog/medical-coding-and-revenue-cycle-complete-guide-for-independent-practices">Medical coding and revenue cycle complete guide for independent practices</a></li><li><a href="/blog/best-medical-coding-books-for-2027-cyber-monday">Best medical coding books for 2027</a></li><li><a href="/documentation-audits">Documentation audits</a></li><li><a href="/coding-guidance">Coding guidance</a></li></ul>
+</section>
+
+<section>
+<h2 id="sources-and-further-reading">Sources and further reading</h2>
+<ul>
+<li><a href="https://oig.hhs.gov/compliance/general-compliance-program-guidance/" rel="noopener" target="_blank">HHS OIG: General Compliance Program Guidance</a>: the basics of an effective compliance program.</li>
+<li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" rel="noopener" target="_blank">CMS: National Correct Coding Initiative (NCCI) edits</a>: code pair and unit edits used in Medicare claims.</li>
+<li><a href="https://www.cms.gov/medicare/coding-billing/icd-10-codes" rel="noopener" target="_blank">CMS: ICD-10</a>: official ICD-10 code files and guidelines.</li>
+<li><a href="https://www.cdc.gov/nchs/icd/icd-10-cm.htm" rel="noopener" target="_blank">CDC: ICD-10-CM</a>: the official diagnosis code set and annual updates.</li>
+<li><a href="https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system" rel="noopener" target="_blank">CMS: HCPCS</a>: the Healthcare Common Procedure Coding System.</li>
+<li><a href="https://www.ama-assn.org/practice-management/cpt" rel="noopener" target="_blank">AMA: CPT</a>: Current Procedural Terminology from the American Medical Association.</li>
+<li><a href="https://www.hhs.gov/hipaa/for-professionals/covered-entities/sample-business-associate-agreement-provisions/index.html" rel="noopener" target="_blank">HHS: Sample business associate agreement provisions</a>: HIPAA contract basics for vendors.</li>
+<li><a href="https://www.linkedin.com/pulse/stop-putting-ai-between-me-my-doctor-how-much-artificial-srbsc/" rel="noopener" target="_blank">Stop Putting AI Between Me and My Doctor</a>: the GetServices.ai essay on where AI belongs in care.</li>
+</ul>
+</section>
+
+<p class="back"><a href="/blog/">← More guides</a></p></article></main><footer class="fs-footer" style="--fs-accent:#0f9b8e;--fs-accent-fg:#fff"><div class="fs-strip"><div class="fs-row"><div class="fs-nl-wrap"><p class="fs-title">Get new coding &amp; billing guides by email</p><form class="fs-nl" action="https://formsubmit.co/ajax/agents@getservices.ai" method="POST" data-fs-newsletter data-w3f><input type="hidden" name="site" value="massmedicalcoding.com"><input type="hidden" name="from_name" value="Mass Medical Coding"><input type="hidden" name="_subject" value="New newsletter signup: Mass Medical Coding"><input type="checkbox" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true"><label class="fs-sr" for="fs-email">Email address</label><input id="fs-email" type="email" name="email" required autocomplete="email" placeholder="Your email address"><button type="submit">Subscribe</button><label class="fs-consent"><input type="checkbox" name="consent" value="yes" required> I agree to receive emails from Mass Medical Coding. Unsubscribe anytime.</label><p class="fs-help" style="flex-basis:100%;margin:6px 0 0;font-size:12.5px;opacity:.8">Practical coding, documentation and denial-prevention tips. We never share your email. <a href="/privacy-policy" style="color:inherit;text-decoration:underline">Privacy policy</a></p></form></div><div class="fs-side"><div class="fs-soc" aria-label="Follow Mass Medical Coding"><a href="https://www.linkedin.com/company/www-getservices-ai/" target="_blank" rel="noopener noreferrer me" aria-label="GetServices.ai on LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.31-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21H9z"/></svg></a><a href="https://www.facebook.com/profile.php?id=61593811161300" target="_blank" rel="noopener noreferrer me" aria-label="GetServices.ai on Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.87.25-1.46 1.5-1.46H16.6V4.46A21 21 0 0 0 14.3 4.3c-2.3 0-3.8 1.4-3.8 3.95v2.25H8v3h2.5V21z"/></svg></a><a href="https://x.com/getservicesai" target="_blank" rel="noopener noreferrer me" aria-label="GetServices.ai on X"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.75 3h3.06l-6.68 7.64L22 21h-6.16l-4.82-6.3L5.5 21H2.44l7.15-8.17L2 3h6.31l4.36 5.76zm-1.07 16.17h1.7L7.4 4.74H5.58z"/></svg></a><a href="https://www.instagram.com/getservices.ai/" target="_blank" rel="noopener noreferrer me" aria-label="GetServices.ai on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4zm0 7.75a3.05 3.05 0 1 1 0-6.1 3.05 3.05 0 0 1 0 6.1zM16.9 6a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2zM12 3c-2.44 0-2.75 0-3.71.05C5.4 3.18 3.18 5.4 3.05 8.29 3 9.25 3 9.56 3 12s0 2.75.05 3.71c.13 2.89 2.35 5.11 5.24 5.24.96.05 1.27.05 3.71.05s2.75 0 3.71-.05c2.89-.13 5.11-2.35 5.24-5.24.05-.96.05-1.27.05-3.71s0-2.75-.05-3.71c-.13-2.89-2.35-5.11-5.24-5.24C14.75 3 14.44 3 12 3zm0 1.62c2.4 0 2.69 0 3.64.05 2.2.1 3.59 1.49 3.69 3.69.05.95.05 1.24.05 3.64s0 2.69-.05 3.64c-.1 2.2-1.49 3.59-3.69 3.69-.95.05-1.24.05-3.64.05s-2.69 0-3.64-.05c-2.2-.1-3.59-1.49-3.69-3.69-.05-.95-.05-1.24-.05-3.64s0-2.69.05-3.64c.1-2.2 1.49-3.59 3.69-3.69.95-.05 1.24-.05 3.64-.05z"/></svg></a><a href="https://www.youtube.com/@Agent4Business" target="_blank" rel="noopener noreferrer me" aria-label="GetServices.ai on YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.76-1.77C18.27 5 12 5 12 5s-6.27 0-7.84.43A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.76 1.77C5.73 19 12 19 12 19s6.27 0 7.84-.43a2.5 2.5 0 0 0 1.76-1.77A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg></a></div><p class="fs-contact"><a href="mailto:agents@getservices.ai">agents@getservices.ai</a><a href="tel:+13137291534">313-729-1534</a></p></div></div></div></footer><script id="w3f-handler">(function(){function msg(f){var m=f.querySelector(".w3f-msg");if(!m){m=document.createElement("p");m.className="w3f-msg";m.setAttribute("role","status");m.style.cssText="flex-basis:100%;width:100%;margin:8px 0 0;font-size:14px;line-height:1.4";f.appendChild(m);}return m}document.addEventListener("submit",function(e){var f=e.target;if(!f||!f.matches||!f.matches("form[data-w3f]"))return;e.preventDefault();e.stopImmediatePropagation();var m=msg(f),b=f.querySelector("button[type=submit],button:not([type]),input[type=submit]");if(b)b.disabled=true;m.textContent="Sending…";fetch(f.action,{method:"POST",headers:{Accept:"application/json"},body:new FormData(f)}).then(function(r){return r.json().catch(function(){return{success:r.ok}})}).then(function(d){if(!d||!d.success)throw 0;m.textContent="Thanks! You are subscribed.";f.reset();}).catch(function(){m.textContent="Sorry, that did not go through. Please try again or email agents@getservices.ai."}).then(function(){if(b)b.disabled=false})},true);})();</script><script src="/assistant.js" defer data-endpoint="https://gs-site-assistant.python-tester.workers.dev/chat" data-tenant="mmc" data-name="Mass Medical Coding Assistant" data-lead-email="agents@getservices.ai" data-form-url="/#contact"></script>
+</body></html>
