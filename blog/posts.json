@@ -1,5 +1,19 @@
 [
   {
+    "keyword": "AI in medical coding",
+    "title": "AI in Medical Coding: A Human-in-the-Loop Guide for Small Practices",
+    "description": "How to use AI in medical coding safely: where it helps coders, where humans stay in charge, compliance guardrails, a pilot plan and what to measure.",
+    "file": "ai-in-medical-coding-human-in-the-loop.html",
+    "date": "2026-12-07",
+    "archetype": "authority_guide",
+    "archetype_confidence": null,
+    "risk_level": "medium",
+    "requires_human_review": true,
+    "google_quality_passed": false,
+    "eeat_score": null,
+    "seo_aeo_score": null
+  },
+  {
     "keyword": "medical coding services",
     "title": "Medical Coding Services for Physician Practices: What's Included and How to Choose",
     "description": "What medical coding services include for US physician practices: coding reviews, documentation and compliance audits, denial prevention, RCM consulting.",
