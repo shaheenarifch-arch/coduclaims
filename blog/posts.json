@@ -79,5 +79,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 10.0
+  },
+  {
+    "keyword": "how to reduce claim denials in a physician practice",
+    "title": "How to Reduce Claim Denials in a Physician Practice",
+    "description": "Learn how to reduce claim denials in a physician practice with a step-by-step workflow: eligibility, coding, documentation, tracking and appeals.",
+    "file": "how-to-reduce-claim-denials-in-a-physician-practice.html",
+    "date": "2026-12-19",
+    "archetype": "how_to",
+    "archetype_confidence": 0.64,
+    "risk_level": "medium",
+    "requires_human_review": true,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.7
   }
 ]
