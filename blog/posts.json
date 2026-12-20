@@ -93,5 +93,13 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.7
+  },
+  {
+    "keyword": "ai in medical coding and billing",
+    "title": "AI in Medical Coding and Billing: Skills, Courses & Career Guide",
+    "description": "Learn how AI is changing medical coding and billing, including ICD-10, CPT, denial management, HIPAA, ICT courses, automation, certifications, and a practical learning roadmap.",
+    "file": "ai-medical-coding-billing-ict-course-guide.html",
+    "date": "2026-12-19",
+    "archetype": "guide"
   }
 ]
